@@ -1,0 +1,16 @@
+export const C = {
+  navy: '#113656',
+  navyDark: '#082A45',
+  teal: '#078F89',
+  green: '#20A578',
+  blue: '#3983AD',
+  white: '#FFFFFF',
+  bg: '#F3F8F9',
+  pale: '#E5F6F2',
+  paleBlue: '#E8F2FB',
+  text: '#203549',
+  muted: '#6B8191',
+  border: '#E2EAEE',
+  amber: '#E5A540',
+  salmon: '#D96D63',
+};
